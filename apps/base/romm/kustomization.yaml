@@ -25,4 +25,4 @@ configMapGenerator:
 
 images:
   - name: docker.io/rommapp/romm
-    newTag: "5.5.0-beta.1" 
+    newTag: "5.5.2" 
