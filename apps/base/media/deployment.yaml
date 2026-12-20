@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: openlist
-          image: docker.io/openlistteam/openlist:v4.2.6
+          image: docker.io/openlistteam/openlist
           ports:
             - containerPort: 5244
               name: http
